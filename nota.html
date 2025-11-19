@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Notas</title>
+
+    <link rel="stylesheet" href="stylenota.css">
+
+</head>
+<body>
+    <script>
+        alert("Olá caro aluno, atravéz deste site iremos te ajudar a calcular suas notas e ver se caso precisará de recuperação eu está passado de ano! Basta informar suas notas e calcular ")
+    </script>
+    
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUJJ3fE9MJTf4sHQ43nUo9P9wf7L_d0P4yhg&s" alt="">
+
+    <h1>Controle de Notas </h1>
+    <label> Nota do primeiro trimestre: </label>
+    <input type="number" id="inPrimeiro">
+
+    <label> Nota do segundo trimestre: </label>
+    <input type="number" id="inSegundo">
+
+    <label> Nota do terceiro trimestre: </label>
+    <input type="number" id="inTerceiro">
+
+    <button onclick="somarNotas()"> Calcular Notas </button>
+    <h3 id="outCalculo"></h3>
+
+    <label> Deseja calcular sua média? Clique aqui: </label>
+    <button onclick="calcularMedia()"> Calcular média geral </button>
+    <h4 id="outMedia"></h4>
+
+    <h5>Programado pro: Maria Eliza R.G Alves.</h5>
+
+    <script src="scriptnota.js"></script>
+
+</body>
+</html>
